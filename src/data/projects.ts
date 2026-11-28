@@ -187,6 +187,30 @@ export const projects: Project[] = [
     ],
     published: true,
   },
+  {
+    slug: 'ajedrez-tmux',
+    name: 'Ajedrez Tmux',
+    eyebrow: 'Ajedrez en terminal',
+    description:
+      'Juego de ajedrez en consola para Termux y tmux, con cinco rivales controlados por Stockfish.',
+    longDescription:
+      'Proyecto en Python para jugar ajedrez desde Android con Termux y tmux. Permite elegir entre cinco niveles, guardar partidas en PGN y usar Stockfish como motor de juego.',
+    technologies: ['Python', 'Termux', 'tmux', 'Stockfish'],
+    categories: ['Python', 'Ajedrez', 'Terminal'],
+    image: '/projects/ajedrez-tmux.svg',
+    imageAlt: 'Ilustración de un tablero de ajedrez en la terminal',
+    repository: 'https://github.com/israelubeda/ajedrez-tmux',
+    status: 'Público · disponible como referencia',
+    verifiedAt: '2026-11-28',
+    featured: false,
+    order: 8,
+    facts: [
+      'Juego de consola para Android con Termux y tmux.',
+      'Cinco rivales configurados con Stockfish.',
+      'Permite guardar partidas en formato PGN.',
+    ],
+    published: true,
+  },
 ];
 
 export const projectDrafts: Project[] = [

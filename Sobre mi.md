@@ -26,6 +26,7 @@ My name is Israel Ubeda. I have the following qualities:
 | Odoo-Qweb generacion de informes profesionales completo | Udemy | 05/10/2022 | [Odoo-Qweb generacion de informes profesionales completo](cursos/Odoo-Qweb generacion de informes profesionales completos.pdf)|
 | Experto en Smart Contracts DApps Blockchain Solidity y BNB | Udemy | 05/10/2022 | [Experto en Smart Contracts DApps Blockchain Solidity y BNB](cursos/Experto en Smart Contracts DApps Blockchain Solidity y BNB.pdf)|
 | Metodologias agiles Scrum para mipes | SERCOTEC | 05/06/2023 | [Metodologias agiles Scrum para mipes](cursos/Scrum.pdf)|
+| Ajedrez: 8 elementos de estrategia y táctica | Primario | 28/11/2026 | [Ver certificado](cursos/certificado-primario-PFLZQ8.pdf) |
 
 Tools:
 

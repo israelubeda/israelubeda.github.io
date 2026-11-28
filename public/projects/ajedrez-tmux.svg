@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title">
+  <title id="title">Ajedrez en terminal</title>
+  <rect width="1200" height="600" fill="#111316"/>
+  <rect x="86" y="72" width="1028" height="456" rx="18" fill="#1c2225" stroke="#42d8c6" stroke-width="3"/>
+  <rect x="86" y="72" width="1028" height="58" rx="18" fill="#283236"/>
+  <circle cx="124" cy="102" r="9" fill="#ff6a3d"/>
+  <circle cx="154" cy="102" r="9" fill="#f6c453"/>
+  <circle cx="184" cy="102" r="9" fill="#42d8c6"/>
+  <text x="240" y="110" fill="#c0d0cb" font-family="monospace" font-size="22">tmux · ajedrez.py</text>
+  <text x="155" y="208" fill="#42d8c6" font-family="monospace" font-size="38">♜ ♞ ♝ ♛ ♚ ♝ ♞ ♜</text>
+  <text x="155" y="268" fill="#e7e7df" font-family="monospace" font-size="38">♟ ♟ ♟ ♟ ♟ ♟ ♟ ♟</text>
+  <text x="155" y="328" fill="#667a79" font-family="monospace" font-size="38">· · · · · · · ·</text>
+  <text x="155" y="388" fill="#f6c453" font-family="monospace" font-size="38">♙ ♙ ♙ ♙ ♙ ♙ ♙ ♙</text>
+  <text x="155" y="448" fill="#e7e7df" font-family="monospace" font-size="38">♖ ♘ ♗ ♕ ♔ ♗ ♘ ♖</text>
+  <path d="M720 170v310" stroke="#425351" stroke-width="2"/>
+  <text x="770" y="226" fill="#42d8c6" font-family="monospace" font-size="24">STOCKFISH</text>
+  <text x="770" y="286" fill="#e7e7df" font-family="monospace" font-size="21">5 rivales</text>
+  <text x="770" y="335" fill="#e7e7df" font-family="monospace" font-size="21">Partidas PGN</text>
+  <text x="770" y="384" fill="#f6c453" font-family="monospace" font-size="21">$ e4_</text>
+</svg>

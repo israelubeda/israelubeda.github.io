@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import { courses } from '@/data/courses';
 ---
 
 <BaseLayout
@@ -58,8 +59,79 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
       </article>
     </div>
   </section>
+  <section class="section section--bordered" id="cursos">
+    <div class="shell">
+      <p class="kicker">Formación continua</p>
+      <h2 class="courses-title">Cursos y certificados</h2>
+      <p class="courses-intro">
+        Aprendizajes en programación, automatización, tecnología y gestión.
+      </p>
+      <div class="courses-list">
+        {
+          courses.map((course) => (
+            <article class="course">
+              <div>
+                <h3>{course.name}</h3>
+                <p>
+                  {course.institution} · {course.date}
+                </p>
+              </div>
+              <a
+                href={`/cursos/${encodeURIComponent(course.certificate)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Ver certificado de ${course.name} (PDF)`}
+              >
+                Ver certificado ↗
+              </a>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
 </BaseLayout>
 <style>
+  .courses-title {
+    margin: 0;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    letter-spacing: -0.06em;
+    line-height: 1;
+  }
+  .courses-intro {
+    max-width: 48rem;
+    color: var(--muted);
+  }
+  .courses-list {
+    margin-top: 2rem;
+    border-top: 1px solid var(--line);
+  }
+  .course {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .course h3 {
+    margin: 0;
+    font-size: 1.08rem;
+  }
+  .course p {
+    margin: 0.2rem 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .course a {
+    color: var(--accent);
+    font-weight: 650;
+    white-space: nowrap;
+  }
+  .course a:hover {
+    text-decoration: underline;
+  }
   .about-grid {
     display: grid;
     gap: 3rem;
